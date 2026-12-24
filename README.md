@@ -6,6 +6,10 @@ A small Android app that helps the ALPINE_OPTIM app connect to an Alpine OPTIM a
 
 ![Amp Helper's screens](amp-helper-screens.png)
 
+## Download
+
+Get `AmpHelper.apk` from the [latest release](https://github.com/mtxleader/amp-helper/releases/latest) and open it on your phone. Android will ask you to allow installs from your browser or file app. On Samsung phones, Auto Blocker may also stop the install while it is on. Turn those protections back on afterwards.
+
 ## The problem
 
 The amp advertises over Bluetooth LE with a **random** address type. On the phone tested, ALPINE_OPTIM 3.200000 asked Android to connect to the same address as a **public** one. Android then looked for a device that wasn't there and gave up after about 10 seconds (GATT status 147).
