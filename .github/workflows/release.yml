@@ -1,0 +1,14 @@
+name: release
+on:
+  push:
+    tags: ['v*']
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: gh release create "$GITHUB_REF_NAME" AmpHelper.apk AmpHelper.apk.sha256 --title "Amp Helper 1.2" --notes-file RELEASE.md
+        env:
+          GH_TOKEN: ${{ github.token }}
