@@ -1,6 +1,14 @@
-# Amp Helper
+# Amp Helper: fix for ALPINE_OPTIM not connecting on Android
 
-A small Android app that helps the ALPINE_OPTIM app connect to an Alpine OPTIM amplifier when the amp is found but the connection always times out.
+**Alpine OPTIM app won't connect to your amp over Bluetooth?** Amp Helper is a small Android app that helps ALPINE_OPTIM connect when the amp is found but the connection always times out.
+
+It may help if:
+
+- ALPINE_OPTIM finds your amp ("DSP HD-...") on Android but won't connect, and shows no error.
+- The amp is paired and plays music over Bluetooth, but the app can't connect to it.
+- The amp only appears in ALPINE_OPTIM while it's connected in Bluetooth settings.
+
+ALPINE_OPTIM is the app for Alpine's OPTIM DSP amplifiers, the PXE-C80-88 and PXE-C60-60. Amp Helper has been tested with only one amp so far, see [Limits](#limits).
 
 **Unofficial.** This project is not affiliated with, endorsed by or supported by Alpine. "Alpine" and "OPTIM" belong to their owners. It contains no Alpine code. Use it at your own risk.
 
@@ -35,7 +43,7 @@ If the amp wasn't listed in time, tap **Start over** in the notification and sca
 ## Limits
 
 - Tested with one amp and one Samsung phone running Android 17. Other phones, including Pixels, are untested.
-- Needs Android 13 or later.
+- Amp Helper needs Android 13 or later, but ALPINE_OPTIM 3.200000 itself needs Android 15 or later.
 - It looks for a Bluetooth name containing "DSP". If your amp has another name, change the check in `MainActivity.found`.
 - It keeps a short log in its private app storage. It has no internet permission.
 
