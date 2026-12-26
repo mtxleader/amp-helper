@@ -1,4 +1,5 @@
 *.apk
+!/AmpHelper.apk
 *.idsig
 *.keystore
 *.jks

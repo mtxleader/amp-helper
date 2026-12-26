@@ -8,7 +8,7 @@ A small Android app that helps the ALPINE_OPTIM app connect to an Alpine OPTIM a
 
 ## Download
 
-Download [AmpHelper.apk, version 1.2](https://github.com/mtxleader/amp-helper/raw/v1.2/AmpHelper.apk) and open it on your phone. Android will ask you to allow installs from your browser or file app. On Samsung phones, Auto Blocker may also stop the install while it is on. Turn those protections back on afterwards.
+Download [AmpHelper.apk, version 1.2](https://github.com/mtxleader/amp-helper/raw/main/AmpHelper.apk) and open it on your phone. Android will ask you to allow installs from your browser or file app. On Samsung phones, Auto Blocker may also stop the install while it is on. Turn those protections back on afterwards.
 
 ## The problem
 
